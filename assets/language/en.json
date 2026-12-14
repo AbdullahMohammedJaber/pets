@@ -1,0 +1,456 @@
+{
+  "app_name": "Petly",
+  "general": {
+    "error": "An error occurred",
+    "retry": "Retry",
+    "no_internet": "No internet connection",
+    "coming_soon": "Coming soon",
+    "logout": "Log out",
+    "cancel": "Cancel",
+    "search_hint": "Search...",
+    "something_wrong": "Something went wrong"
+  },
+  "guest": {
+    "continue": "Continue as Guest",
+    "login": "Login",
+    "tab_title": "Log in to see this",
+    "login_required_title": "Login Required",
+    "login_required_message": "Log in or create an account to continue.",
+    "required": {
+      "bookings": "You need to log in to manage your bookings in the app and enjoy all of its services.",
+      "messages": "You need to log in to follow your messages in the app and enjoy all of its services.",
+      "notifications": "You need to log in to see your notifications in the app and enjoy all of its services.",
+      "pets": "You need to log in to manage your pets in the app and enjoy all of its services."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "notifications": "Notifications",
+    "bookings": "Bookings",
+    "messages": "Messages",
+    "profile": "Profile"
+  },
+  "onboarding": {
+    "next": "Next",
+    "get_started": "Get Started",
+    "skip": "Skip",
+    "previous": "Previous",
+    "care": {
+      "title": "Care for Every Pet",
+      "subtitle": "Find vet visits, checkups, vaccinations and dental care for your pet all in one place"
+    },
+    "grooming": {
+      "title": "Fresh & Happy Paws",
+      "subtitle": "Treat your pet to grooming, baths, haircuts, and nail trims for a fresh, clean look"
+    },
+    "home": {
+      "title": "Pet Care at Home",
+      "subtitle": "Explore at-home services that bring care and comfort right to your pet"
+    }
+  },
+  "auth": {
+    "or": "Or",
+    "fields": {
+      "user_name": "User Name",
+      "user_name_hint": "enter your name...",
+      "phone": "Phone Number",
+      "email": "Email",
+      "email_hint": "enter your email...",
+      "email_hint_short": "enter your email",
+      "password": "Password",
+      "password_hint": "enter your password",
+      "new_password": "New Password",
+      "confirm_password": "Confirm Password",
+      "confirm_password_hint": "enter your confirm password"
+    },
+    "login": {
+      "title": "Sign in to your Account",
+      "subtitle": "Enter your email and password to log in",
+      "remember_me": "Remember me",
+      "forgot_password": "Forgot Password ?",
+      "submit": "Login",
+      "no_account": "Don’t have an account?",
+      "sign_up": "Sign Up"
+    },
+    "sign_up": {
+      "title": "Create Account",
+      "subtitle": "Create an account to continue!",
+      "submit": "Create Account",
+      "have_account": "Already have an account?",
+      "login": "Login"
+    },
+    "otp": {
+      "title": "Enter the OTP",
+      "sent_to": "A verification code has been sent to ",
+      "not_received": "Didn’t receive the OTP?",
+      "resend": "Resend",
+      "resent": "A new code has been sent",
+      "expires_in": "The code expires in ",
+      "expired": "The code has expired, tap Resend to get a new one",
+      "submit": "Verification"
+    },
+    "reset": {
+      "title": "Reset password",
+      "subtitle": "Enter Your New Password",
+      "submit": "Reset password"
+    },
+    "password_updated": {
+      "title": "The Password has been Updated successfully",
+      "continue": "Continue"
+    },
+    "validation": {
+      "name": "Enter your name",
+      "name_length": "Name must be at least {} characters",
+      "phone": "Enter a valid phone number",
+      "phone_length": "Phone number must be {} digits",
+      "email": "Enter a valid email",
+      "email_for_reset": "Enter your email above to reset your password",
+      "password": "Enter your password",
+      "password_length": "Password must be at least 6 characters",
+      "password_match": "Passwords don’t match",
+      "otp": "Enter the 6-digit code"
+    },
+    "errors": {
+      "not_customer": "This isn't a customer account. Please use the provider app"
+    }
+  },
+  "home": {
+    "select_location": "Select Your Location",
+    "services": "Services",
+    "categories": {
+      "veterinary": "Veterinary",
+      "grooming": "Grooming",
+      "boarding": "Boarding",
+      "home_service": "Home Service",
+      "dog_walking": "Dog Walking",
+      "training": "Training"
+    }
+  },
+  "pets": {
+    "view_profile": "View Profile",
+    "types": {
+      "dog": "Dog",
+      "cat": "Cat",
+      "rabbit": "Rabbit",
+      "hamster": "Hamster",
+      "bird": "Bird",
+      "turtle": "Turtle",
+      "fish": "Fish"
+    },
+    "genders": {
+      "male": "Male",
+      "female": "Female"
+    },
+    "stats": {
+      "age": "Age",
+      "nutrition": "Nutriations",
+      "weight": "Weight",
+      "height": "Height"
+    },
+    "units": {
+      "kg": "kg",
+      "kg_upper": "KG",
+      "cm": "cm"
+    },
+    "meet": {
+      "title": "Let’s meet your pet",
+      "subtitle": "The pet profile helps in booking the appropriate care for it",
+      "add": "Add My Pet",
+      "later": "Maybe Later"
+    },
+    "form": {
+      "title": "Meet your pet",
+      "edit_title": "Edit Pet",
+      "photo": "Pet Photo",
+      "choose_photo": "Choose a Photo",
+      "photo_formats": "JPEG, PNG formats, up to 50MB",
+      "photo_error": "Couldn’t open your photos",
+      "name": "Pet Name",
+      "name_hint": "enter the pet name",
+      "type": "Select Your Pet Type",
+      "lineage": "Lineage",
+      "lineage_hint": "select lineage",
+      "gender": "Gender",
+      "gender_hint": "select gender",
+      "age": "Approximate age",
+      "age_hint": "enter the approximate age",
+      "weight": "weight",
+      "weight_hint": "enter the weight",
+      "notes": "Notes",
+      "notes_hint": "notes...",
+      "add": "Add",
+      "save": "Save",
+      "saved": "The pet has been updated",
+      "no_breeds": "No lineages listed for this type yet",
+      "types_error": "Couldn’t load the pet types. Tap to retry",
+      "validation": {
+        "name": "Enter your pet’s name",
+        "type": "Select your pet type first"
+      }
+    },
+    "added": {
+      "title": "The pet has been added successfully",
+      "continue": "Continue",
+      "another": "Add Another Pet"
+    },
+    "profile": {
+      "title": "Pet Profile",
+      "edit": "Edit",
+      "delete": "Delete Pet",
+      "delete_title": "Delete this pet?",
+      "delete_message": "{} and its details will be removed from your account.",
+      "deleted": "The pet has been deleted"
+    },
+    "my": {
+      "title": "My Pets",
+      "empty": "No pets yet"
+    }
+  },
+  "search": {
+    "empty": "No results found",
+    "no_clinics": "No clinics in this category yet"
+  },
+  "filters": {
+    "title": "Filters",
+    "reset": "Reset",
+    "sort_by": "Sort By",
+    "sort": {
+      "topRated": "Top Rated",
+      "lowestPrice": "Lowest Price"
+    },
+    "service_type": "Service Type",
+    "service_types": {
+      "vetConsultation": "Veterinary consultations",
+      "checkups": "Periodic check-ups",
+      "vaccinations": "Vaccinations",
+      "careCleaning": "Care &\nCleaning",
+      "hairNails": "Cutting hair & nails",
+      "dental": "Dental\nServices",
+      "homeCare": "Home\nServices",
+      "otherCare": "Other\nservices"
+    },
+    "pet_type": "Pet Type",
+    "city": "City",
+    "city_hint": "select city",
+    "price_range": "Price Range",
+    "min": "Min",
+    "max": "Max",
+    "rating": "Rating",
+    "any": "Any",
+    "date_time": "Date & Time",
+    "date": "Date",
+    "select_date": "Select Date",
+    "time": "Time",
+    "select_time": "Select Time",
+    "apply": "Apply Filters",
+    "load_error": "Couldn't load, tap to retry"
+  },
+  "provider": {
+    "open": "Open Now",
+    "closed": "Closed",
+    "km": "KM",
+    "about": "About",
+    "read_more": "read more",
+    "pets_welcome": "Pet we welcome",
+    "services": "Our Services",
+    "mins": "Mins",
+    "hours": "Hours",
+    "team": "Our Team",
+    "view_all": "view all",
+    "view_less": "view less",
+    "branches": "Branches & Hours",
+    "reviews": "Rating & Reviews",
+    "reviews_count": "reviews",
+    "policy": "Booking & Cancellation Policy",
+    "book": "Book Appointment",
+    "view_profile": "View Profile",
+    "chat_title": "Have a question?",
+    "chat_subtitle": "Message the clinic directly and get your answer",
+    "chat_now": "Chat",
+    "chat_tooltip": "Message the clinic",
+    "chat_unavailable": "Messaging this clinic isn't available yet"
+  },
+  "booking": {
+    "title": "Book Appointment",
+    "choose_pet": "Choose Your Pet",
+    "add_pet": "Add Pet",
+    "branch": "Select Branch",
+    "branch_hint": "select branch",
+    "service": "Select Service",
+    "service_hint": "select service",
+    "specialist": "Select Specialist",
+    "specialist_hint": "select specialist",
+    "date_time": "Select Date & Time",
+    "no_slots": "No times left on this day, pick another day",
+    "pick_first": "Choose the branch, service and specialist to see the free times",
+    "provider_unavailable": "Booking with this provider isn’t available yet",
+    "slots_retry": "Tap to try again",
+    "confirm": "Confirm Appointment",
+    "summary_title": "Booking Summary",
+    "payment_title": "Select Payment Method",
+    "confirm_payment": "Confirm",
+    "booked": "The Appointment has been booked successfully",
+    "payment_page_title": "Payment",
+    "payment_done": "Payment completed, your appointment is confirmed",
+    "payment_failed": "Payment wasn't completed, you can pay from My Bookings",
+    "payment_unavailable": "The payment page couldn't be opened, try again",
+    "continue": "Continue",
+    "rows": {
+      "clinic": "Clinic Name",
+      "pet": "Pet Name",
+      "branch": "Branch Name",
+      "service": "Service",
+      "specialist": "Specialist",
+      "appointment": "Appointment",
+      "payment": "Payment Method",
+      "total": "Total"
+    },
+    "payment": {
+      "card": "Visa / Mastercard",
+      "paypal": "PayPal",
+      "knet": "KNET"
+    },
+    "validation": {
+      "pet": "Choose your pet",
+      "branch": "Select a branch",
+      "service": "Select a service",
+      "specialist": "Select a specialist",
+      "time": "Pick a time"
+    }
+  },
+  "bookings": {
+    "title": "My Bookings",
+    "total": "Total bookings: {}",
+    "tabs": {
+      "all": "All"
+    },
+    "empty_tab": "No bookings here",
+    "status": {
+      "pending": "Awaiting Payment",
+      "upcoming": "Coming",
+      "completed": "Completed",
+      "canceled": "Canceled"
+    },
+    "view_details": "View Details",
+    "pay": "Pay",
+    "cancel": "Cancel",
+    "cancel_title": "Cancel this booking?",
+    "cancel_message": "The appointment will be canceled and the slot released.",
+    "canceled": "The booking has been canceled",
+    "reschedule": "Reschedule",
+    "reschedule_title": "Reschedule Appointment",
+    "reschedule_save": "Save New Time",
+    "reschedule_unavailable": "This booking can’t be moved from the app",
+    "rescheduled": "The appointment has been moved",
+    "details_title": "Booking Details",
+    "empty": "No Bookings Yet",
+    "add_first": "Add Your First Book"
+  },
+  "messages": {
+    "empty": "No Messages Yet",
+    "hint": "Message...",
+    "send_failed": "Message not sent, try again"
+  },
+  "notifications": {
+    "empty": "No notifications yet"
+  },
+  "profile": {
+    "pets_count": {
+      "zero": "No pets",
+      "one": "{} Pet",
+      "other": "{} Pets"
+    },
+    "edit": "Edit Profile",
+    "menu": {
+      "pets": "My Pets",
+      "addresses": "Addresses & Locations",
+      "complaints": "Complaints",
+      "terms": "Terms & Conditions"
+    },
+    "logout": "Logout",
+    "logout_title": "Log out?",
+    "logout_message": "You’ll need to sign in again to use Petly.",
+    "delete_account": {
+      "title": "Delete Account",
+      "warning_title": "This will permanently delete your account",
+      "point_profile": "Your profile and personal details",
+      "point_pets": "Your pets and their information",
+      "point_bookings": "Your bookings history",
+      "point_messages": "Your conversations with clinics",
+      "irreversible": "This can’t be undone.",
+      "password_hint": "Enter your password to confirm",
+      "button": "Delete My Account",
+      "confirm_title": "Delete your account?",
+      "confirm_message": "Your account and all its data will be deleted permanently.",
+      "confirm": "Delete",
+      "done": "Your account has been deleted"
+    },
+    "change_password": "Change Password",
+    "save_changes": "Save Changes",
+    "saved": "Your profile has been updated",
+    "current_password": "Current Password",
+    "current_password_hint": "enter your current Password",
+    "new_password_hint": "enter your new password",
+    "confirm_password_hint": "enter your new password",
+    "password_changed": "Your password has been changed"
+  },
+  "addresses": {
+    "title": "Addresses & Locations",
+    "login_required": "You need to log in to manage your addresses in the app and enjoy all of its services.",
+    "saved_title": "Saved Locations",
+    "empty": "No saved locations yet",
+    "add_title": "Add New Location",
+    "name": "Location Name",
+    "name_hint": "enter your location name",
+    "names": {
+      "home": "Home",
+      "work": "Work",
+      "other": "Other"
+    },
+    "mark": "Mark Location",
+    "mark_hint": "mark location",
+    "custom_name": "Custom Location Name",
+    "custom_name_hint": "e.g. Grandma's house",
+    "description": "Location Description",
+    "description_hint": "building, floor, nearby landmark…",
+    "set_default": "Set as default location",
+    "save": "Save",
+    "saved": "The location has been saved",
+    "default": "Default",
+    "make_default": "Set as default",
+    "delete": "Delete location",
+    "delete_title": "Delete this location?",
+    "delete_message": "{} will be removed from your saved locations.",
+    "deleted": "The location has been deleted",
+    "locating": "Getting your location…",
+    "located": "Your current location has been set",
+    "validation": {
+      "name": "Choose the location name",
+      "custom_name": "Enter the location name",
+      "location": "Enter the location"
+    }
+  },
+  "location": {
+    "errors": {
+      "serviceOff": "Turn on location services to save your address",
+      "denied": "Allow location access to save your address",
+      "deniedForever": "Location access is off for Petly. Enable it in Settings",
+      "failed": "Couldn’t get your location. Try again"
+    }
+  },
+  "complaints": {
+    "title": "Complaints",
+    "label": "Complaint Text",
+    "hint": "Text of the complaint",
+    "send": "Send",
+    "sent": "Your complaint has been sent",
+    "attach": "Attach an image (optional)",
+    "attached": "Image attached",
+    "remove": "Remove",
+    "validation": "Write your complaint (at least 10 characters)"
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "version": "Version"
+  }
+}

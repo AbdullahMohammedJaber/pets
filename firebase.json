@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"petlyproject","appId":"1:813499380261:android:0df79367b8f71fda9e85cc","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"petlyproject","configurations":{"android":"1:813499380261:android:0df79367b8f71fda9e85cc","ios":"1:813499380261:ios:7728e580cf06b3199e85cc"}}}}}}

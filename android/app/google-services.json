@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "813499380261",
+    "project_id": "petlyproject",
+    "storage_bucket": "petlyproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:813499380261:android:0df79367b8f71fda9e85cc",
+        "android_client_info": {
+          "package_name": "com.onpoint.pets"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2pRAjHAF2Ci1UlZTDhz5jjl47tcFJb5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

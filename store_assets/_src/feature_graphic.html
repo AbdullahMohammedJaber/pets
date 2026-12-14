@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; width: 1024px; height: 500px; overflow: hidden; }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at 85% 20%, #2cc3dc 0%, transparent 45%),
+                linear-gradient(135deg, #06A4C0 0%, #0487A0 100%);
+    color: #fff; position: relative;
+  }
+  .paws { position: absolute; inset: 0; opacity: .08;
+    background-image: url('../../assets/icons/paw.svg');
+    background-size: 64px; background-repeat: space; filter: brightness(10); }
+  .wrap { position: absolute; left: 80px; top: 0; bottom: 0; display: flex;
+    flex-direction: column; justify-content: center; width: 560px; }
+  .logo { width: 230px; margin-bottom: 30px; }
+  h1 { font-size: 46px; line-height: 1.15; margin: 0 0 18px; font-weight: 700; }
+  p { font-size: 21px; margin: 0; opacity: .9; font-weight: 500; }
+  .badge { position: absolute; right: 90px; top: 50%; transform: translateY(-50%);
+    width: 300px; height: 300px; border-radius: 70px; background: rgba(255,255,255,.14);
+    border: 2px solid rgba(255,255,255,.3); display: grid; place-items: center;
+    box-shadow: 0 30px 60px rgba(0,0,0,.18); }
+  .badge { overflow: hidden; }
+  .badge img { width: 470px; filter: brightness(0) invert(1); position: absolute;
+    left: 50%; top: 50%; transform: translate(-50%, -50%); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="logo" src="../../assets/images/logo_white.svg">
+    <h1>Care for your pets,<br>all in one place</h1>
+    <p>Find trusted clinics, book visits and chat with vets.</p>
+  </div>
+  <div class="badge"><img src="../../assets/app_icon/icon_foreground.svg"></div>
+</body>
+</html>
